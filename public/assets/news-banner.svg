@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 160" fill="none">
+  <rect width="480" height="160" fill="#ECFDF5"/>
+
+  <!-- 배경 장식 -->
+  <circle cx="430" cy="20" r="70" fill="#D1FAE5" opacity="0.7"/>
+  <circle cx="50" cy="150" r="55" fill="#D1FAE5" opacity="0.5"/>
+
+  <!-- 신문/카드 메인 -->
+  <rect x="48" y="28" width="220" height="108" rx="10" fill="white" opacity="0.9"/>
+  <rect x="48" y="28" width="220" height="32" rx="10" fill="#059669"/>
+  <rect x="48" y="50" width="220" height="10" fill="#059669"/>
+
+  <!-- 헤더 텍스트 라인 -->
+  <rect x="60" y="36" width="80" height="8" rx="4" fill="white" opacity="0.9"/>
+  <rect x="148" y="36" width="40" height="8" rx="4" fill="white" opacity="0.5"/>
+
+  <!-- 본문 라인들 -->
+  <rect x="60" y="72" width="180" height="7" rx="3.5" fill="#D1FAE5"/>
+  <rect x="60" y="85" width="160" height="7" rx="3.5" fill="#D1FAE5"/>
+  <rect x="60" y="98" width="140" height="7" rx="3.5" fill="#D1FAE5"/>
+  <rect x="60" y="111" width="100" height="7" rx="3.5" fill="#D1FAE5"/>
+
+  <!-- 구분선 -->
+  <rect x="60" y="124" width="200" height="1" fill="#A7F3D0"/>
+
+  <!-- 날짜/태그 -->
+  <rect x="60" y="130" width="50" height="6" rx="3" fill="#A7F3D0"/>
+  <rect x="118" y="130" width="35" height="6" rx="3" fill="#A7F3D0"/>
+
+  <!-- 오른쪽 아이콘/일러스트 -->
+  <!-- 종이비행기 -->
+  <g transform="translate(320, 55) rotate(-20)">
+    <polygon points="0,0 50,20 0,40" fill="#059669" opacity="0.9"/>
+    <polygon points="0,20 50,20 0,40" fill="#047857" opacity="0.9"/>
+    <line x1="0" y1="20" x2="50" y2="20" stroke="white" stroke-width="1.5" opacity="0.5"/>
+  </g>
+
+  <!-- 점선 궤적 -->
+  <path d="M 370 75 Q 400 50 430 65 Q 450 75 440 95" stroke="#059669" stroke-width="1.5" stroke-dasharray="4,4" fill="none" opacity="0.4"/>
+
+  <!-- 텍스트 -->
+  <text x="400" y="118" font-family="-apple-system, sans-serif" font-size="12" font-weight="600" fill="#059669" opacity="0.8" text-anchor="middle">매일 아침</text>
+  <text x="400" y="134" font-family="-apple-system, sans-serif" font-size="12" font-weight="600" fill="#059669" opacity="0.8" text-anchor="middle">먼저 받아보세요</text>
+
+  <!-- 작은 장식 -->
+  <circle cx="310" cy="35" r="4" fill="#059669" opacity="0.3"/>
+  <circle cx="298" cy="48" r="2.5" fill="#10B981" opacity="0.3"/>
+  <circle cx="322" cy="50" r="2" fill="#047857" opacity="0.4"/>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 160" fill="none">
+  <rect width="480" height="160" fill="#FFF7ED"/>
+
+  <!-- 배경 장식 -->
+  <circle cx="420" cy="25" r="65" fill="#FED7AA" opacity="0.5"/>
+  <circle cx="55" cy="145" r="50" fill="#FED7AA" opacity="0.4"/>
+
+  <!-- 쇼핑백 메인 -->
+  <rect x="55" y="55" width="90" height="85" rx="8" fill="#EA580C"/>
+  <rect x="55" y="55" width="90" height="85" rx="8" fill="url(#bag-shade)" opacity="0.2"/>
+  <!-- 손잡이 -->
+  <path d="M 75 55 Q 75 32 100 32 Q 125 32 125 55" stroke="#C2410C" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <!-- 가방 라인 -->
+  <rect x="55" y="80" width="90" height="2" fill="#C2410C" opacity="0.5"/>
+  <!-- 반짝이 별 -->
+  <text x="82" y="108" font-size="22" fill="white" opacity="0.9">✦</text>
+
+  <!-- 상품 태그들 -->
+  <rect x="170" y="35" width="75" height="30" rx="6" fill="white" opacity="0.95"/>
+  <rect x="178" y="43" width="35" height="6" rx="3" fill="#FED7AA"/>
+  <rect x="178" y="53" width="50" height="6" rx="3" fill="#FDBA74"/>
+  <circle cx="240" cy="50" r="8" fill="#EA580C"/>
+  <text x="240" y="54" font-size="8" fill="white" text-anchor="middle" font-weight="700">%</text>
+
+  <rect x="165" y="80" width="80" height="30" rx="6" fill="white" opacity="0.95"/>
+  <rect x="173" y="88" width="40" height="6" rx="3" fill="#FED7AA"/>
+  <rect x="173" y="98" width="55" height="6" rx="3" fill="#FDBA74"/>
+
+  <rect x="175" y="123" width="70" height="22" rx="6" fill="#EA580C"/>
+  <rect x="183" y="129" width="50" height="6" rx="3" fill="white" opacity="0.8"/>
+
+  <!-- 별점 장식 -->
+  <text x="310" y="55" font-size="14" fill="#EA580C" opacity="0.8">★★★★★</text>
+
+  <!-- 텍스트 -->
+  <text x="370" y="88" font-family="-apple-system, sans-serif" font-size="13" font-weight="600" fill="#EA580C" opacity="0.8" text-anchor="middle">회원 전용 혜택</text>
+  <text x="370" y="106" font-family="-apple-system, sans-serif" font-size="13" font-weight="600" fill="#EA580C" opacity="0.8" text-anchor="middle">특가를 누리세요</text>
+
+  <!-- 작은 장식 -->
+  <circle cx="300" cy="35" r="4" fill="#EA580C" opacity="0.3"/>
+  <circle cx="288" cy="48" r="2.5" fill="#F97316" opacity="0.4"/>
+  <circle cx="315" cy="47" r="2" fill="#C2410C" opacity="0.3"/>
+  <circle cx="440" cy="120" r="3.5" fill="#EA580C" opacity="0.3"/>
+  <circle cx="452" cy="108" r="2.5" fill="#F97316" opacity="0.4"/>
+</svg>

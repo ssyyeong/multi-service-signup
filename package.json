@@ -1,0 +1,43 @@
+{
+  "name": "signup-project",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --open /community.html",
+    "dev:community": "vite --open /community.html",
+    "dev:news": "vite --open /news.html",
+    "dev:shopping": "vite --open /shopping.html",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --open /community.html",
+    "preview:community": "vite preview --open /community.html",
+    "preview:news": "vite preview --open /news.html",
+    "preview:shopping": "vite preview --open /shopping.html",
+    "lint": "oxlint src",
+    "typecheck": "tsc -b --noEmit"
+  },
+  "dependencies": {
+    "msw": "^2.14.6",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "react-hook-form": "^7.80.0",
+    "styled-components": "^6.4.3",
+    "zustand": "^5.0.14"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.2",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@types/styled-components": "^5.1.36",
+    "@vitejs/plugin-react": "^6.0.2",
+    "oxlint": "^1.69.0",
+    "typescript": "~6.0.2",
+    "vite": "^8.1.0",
+    "vite-plugin-html": "^3.2.2"
+  },
+  "msw": {
+    "workerDirectory": [
+      "public"
+    ]
+  }
+}

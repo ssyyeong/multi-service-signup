@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 160" fill="none">
+  <rect width="480" height="160" fill="#F5F3FF"/>
+
+  <!-- 배경 원형 장식 -->
+  <circle cx="420" cy="30" r="60" fill="#EDE9FE" opacity="0.8"/>
+  <circle cx="60" cy="140" r="50" fill="#EDE9FE" opacity="0.6"/>
+  <circle cx="240" cy="80" r="90" fill="#EDE9FE" opacity="0.3"/>
+
+  <!-- 말풍선 그룹 (왼쪽) -->
+  <rect x="60" y="45" width="120" height="52" rx="12" fill="#7C3AED"/>
+  <polygon points="80,97 96,97 80,114" fill="#7C3AED"/>
+  <rect x="72" y="58" width="60" height="8" rx="4" fill="white" opacity="0.9"/>
+  <rect x="72" y="72" width="40" height="8" rx="4" fill="white" opacity="0.6"/>
+
+  <!-- 말풍선 그룹 (오른쪽) -->
+  <rect x="220" y="30" width="130" height="52" rx="12" fill="#6D28D9"/>
+  <polygon points="320,82 336,82 336,98" fill="#6D28D9"/>
+  <rect x="232" y="43" width="70" height="8" rx="4" fill="white" opacity="0.9"/>
+  <rect x="232" y="57" width="50" height="8" rx="4" fill="white" opacity="0.6"/>
+
+  <!-- 말풍선 그룹 (아래) -->
+  <rect x="130" y="95" width="110" height="44" rx="12" fill="#8B5CF6"/>
+  <polygon points="150,95 166,95 150,79" fill="#8B5CF6"/>
+  <rect x="142" y="107" width="55" height="7" rx="3.5" fill="white" opacity="0.9"/>
+  <rect x="142" y="120" width="35" height="7" rx="3.5" fill="white" opacity="0.6"/>
+
+  <!-- 텍스트 -->
+  <text x="400" y="90" font-family="-apple-system, sans-serif" font-size="13" font-weight="600" fill="#7C3AED" opacity="0.7" text-anchor="middle">함께 이야기</text>
+  <text x="400" y="108" font-family="-apple-system, sans-serif" font-size="13" font-weight="600" fill="#7C3AED" opacity="0.7" text-anchor="middle">나누는 공간</text>
+
+  <!-- 작은 점 장식 -->
+  <circle cx="370" cy="40" r="4" fill="#7C3AED" opacity="0.4"/>
+  <circle cx="385" cy="55" r="3" fill="#8B5CF6" opacity="0.3"/>
+  <circle cx="358" cy="58" r="2.5" fill="#6D28D9" opacity="0.3"/>
+  <circle cx="200" cy="140" r="3" fill="#7C3AED" opacity="0.3"/>
+  <circle cx="215" cy="128" r="2" fill="#8B5CF6" opacity="0.4"/>
+</svg>
